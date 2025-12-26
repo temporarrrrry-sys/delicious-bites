@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites | Order</title>
+
+  <link rel="stylesheet" href="orderstyle.css">
+</head>
+
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div>
+      <h1>🍴 Delicious Bites</h1>
+      <p>Fresh, Flavorful and Made with Love</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="booking.html">Book Table</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <!-- Order Section -->
+  <section class="order-section">
+    <h2>Order From Your Table</h2>
+
+    <label for="tableNo">Table Number</label>
+    <input type="number" id="tableNo" placeholder="Enter table number" min="1" max="30" required>
+
+    <label for="category">Select Category</label>
+    <select id="category">
+      <option value="">-- Select --</option>
+      <option value="starters">Starters</option>
+      <option value="main_course">Main Course</option>
+      <option value="desserts">Desserts</option>
+    </select>
+
+    <!-- Items will be injected by JS -->
+    <div class="items" id="items"></div>
+
+    <button onclick="addToOrder()">Add to Order</button>
+
+    <!-- Order List -->
+    <div class="order-list">
+      <h3>Your Order</h3>
+      <ul id="order"></ul>
+    </div>
+
+    <label for="instructions">Special Instructions</label>
+    <textarea id="instructions" rows="3"></textarea>
+
+    <button onclick="placeOrder()">Place Order</button>
+  </section>
+
+  <footer>
+    © 2025 Delicious Bites | Made with ❤️ in India
+  </footer>
+
+  <script src="order.js"></script>
+</body>
+</html>

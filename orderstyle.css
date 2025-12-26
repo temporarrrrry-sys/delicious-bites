@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff6cc;
+  color: #333;
+}
+
+/* Hero */
+.hero {
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 5px black;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  text-shadow: 1px 4px 4px black;
+}
+
+/* Navbar */
+.navbar {
+  background: #f9e79f;
+  padding: 15px 0;
+}
+
+.navbar nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: #e67e22;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Order Section */
+.order-section {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffe8a3;
+  border-radius: 12px;
+}
+
+h2 {
+  text-align: center;
+  color: #e59a2f;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #f4a261;
+  color: white;
+  border-radius: 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Item Selection Card */
+.items {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fff3cd;
+  border-radius: 12px;
+  border: 2px solid #f4a261;
+}
+
+/* Checkbox rows */
+.items label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.items label:hover {
+  background: #ffe0a3;
+}
+
+.items input[type="checkbox"] {
+  width: auto;
+  transform: scale(1.2);
+  accent-color: #f4a261;
+}
+
+/* Order List */
+.order-list {
+  margin-top: 25px;
+  padding: 15px;
+  background: #fff8dc;
+  border-radius: 12px;
+  border: 2px solid #e67e22;
+}
+
+.order-list h3 {
+  text-align: center;
+  color: #e67e22;
+  margin-bottom: 10px;
+}
+
+.order-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.order-list li {
+  background: #ffe8a3;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background-color: #d9893d;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 25px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1rem; }
+}
+
